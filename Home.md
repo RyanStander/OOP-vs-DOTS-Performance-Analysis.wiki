@@ -1,0 +1,1 @@
+Welcome to the OOP VS DOTS wiki! Check the sidebar on the right if you're looking for anything specific.
